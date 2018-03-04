@@ -10,3 +10,6 @@
 
 ## USING MINEHUT
 install 3 things 
+
+## Notice!
+Minehut is now updated so now use minenation
