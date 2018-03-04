@@ -2,4 +2,5 @@
 yeah this is sooooooooooo pointless
 
 ## So can you use minehut doing this tut?
-yes!
+Nope, because this wiki is outdated and minehut is greedy money lol
+Use minenation plssssssssssssssssssssssssssssssssssssss
